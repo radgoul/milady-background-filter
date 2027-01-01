@@ -50,7 +50,7 @@ These numbers are for a picture of about 2000 × 2500. If you try this in real P
 
 A fan project, not made by Remilia. The grey picture was recovered from Milady Maker art, which is under the [Viral Public License](LICENSE), so everything here is under it too: copy it, change it, share it, and keep the licence with it.
 
-The example picture is a screenshot of [Stubtown 3D](https://radgoul.github.io/stubtown-3d/), a game by the same maker.
+
 
 ```
 ⠀  ⠀⣠⠶⠾⠟⠃⠀⠀⠀⠀⠀⠀⠈⠙⠳⣆
